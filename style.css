@@ -1,0 +1,442 @@
+@import url(https://fonts.google.com/specimen/Barlow+Semi+Condensed);
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Barlow Semi Condensed;
+}
+
+.container{
+    display: grid;
+    grid-template-areas:
+    "header header main rightsidebar"
+    "navbar footer footer rightsidebar"
+    
+    ;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    grid-gap:20px;
+ background-color:  hsl(0, 0%, 100%);
+ margin: 100px 100px;
+    
+}
+
+header,
+main,
+nav,
+aside,
+footer{
+    padding: 20px;
+    border: none;
+    box-shadow:32px 32px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+header{
+    grid-area: header;
+    max-width:1000px;
+    height: 400px;
+    background-color:  hsl(263, 55%, 52%);
+}
+
+#rent{
+    display: flex;
+    gap: 280px;
+}
+
+#rent .rit img{
+    border-radius: 200px;
+    border:2px solid purple;
+    width: 50px;
+    height: 50px;
+}
+
+#rent .ret img{
+    height:150px;
+}
+
+#rent dl dt pre{
+text-align: justify;
+font-size: 15px;
+margin-top: -10px;
+font-weight: 400;
+font-family:Arial, Helvetica, sans-serif;
+
+color: #fff;
+}
+#rent .rit{
+    display: flex;
+    gap: 20px;
+}
+header p{
+}
+
+h3{
+    position: relative;
+    z-index: 1;
+    margin-top: -90px;
+    color: white;
+    text-align: justify;
+    font-weight: 700;
+    font-size: 25px;
+    opacity: 0.8;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+p{
+    text-align: justify;
+    position: relative;
+    color: #fff;
+    z-index: 1;
+    margin-top: -5px;
+    opacity: 0.8;
+    font-size: 20px;
+    font-weight: 400;
+    font-family:Arial, Helvetica, sans-serif;
+    letter-spacing: 1.5px;
+
+
+}
+
+.reel{
+    display: flex;
+    gap: 20px;
+}
+
+.reel dl dt pre{
+    color: #fff;
+    margin-top: -10px;
+    font-weight: 400;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.reel img{
+        border-radius: 200px;
+    border:2px solid rgb(28, 28, 28);
+    width: 50px;
+    height: 50px;
+}
+main h3{
+    margin-top: -10px;
+}
+
+nav{
+    color: black;
+}
+
+.reep dl dt pre{
+    color: #000;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -10px;
+}
+
+.container nav p{
+    color: #000;
+    position: relative;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    opacity: 0.7;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+}
+.reep{
+    display: flex;
+    gap: 10px;
+    
+}
+.kira {
+    display: flex;
+    color: #000;
+    gap: 20px;
+}
+
+.kira img{
+    border-radius: 200px;
+    border:2px solid rgb(244, 242, 242);
+    width: 50px;
+    height: 50px;
+}
+
+.kira dl dt pre{
+    margin-top: -10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+aside p{
+    color: #000;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+aside h3{
+    color: #000;
+    margin-top: 10px;
+    font-size: 25px;
+    opacity: 0.8;
+}
+
+.reep img{
+    border-radius: 200px;
+    border:2px solid rgb(234, 230, 230);
+    width: 50px;
+    height: 50px;
+}
+
+
+h2{
+    color: #000;
+        text-align: justify;
+    font-weight: 700;
+    font-size: 25px;
+    opacity: 0.8;
+    font-family:Arial, Helvetica, sans-serif;
+}
+/* .reel dl dt{
+    margin-top: -5px;
+    color: #fff;
+    font-weight: 400;
+} */
+main{
+    grid-area: main;
+    max-width: 400px;
+    background-color: hsl(217, 19%, 35%);
+}
+
+aside{
+    grid-area: rightsidebar;
+    width: 400px;
+    background-color:  hsl(0, 0%, 100%);
+}
+nav{
+    grid-area: navbar;
+    max-width: 600px;
+    background-color:  hsl(0, 0%, 100%);
+}
+footer{
+    grid-area: footer;
+    max-width: 900px;
+    background-color: hsl(219, 29%, 14%);
+}
+
+.patrick {
+    display: flex;
+    gap: 20px;
+}
+
+
+footer .patrick dl dt pre{
+color: #fff;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 400;
+font-size: 15px;
+margin-top: 2px;
+
+}
+
+footer img{
+    width: 50px;
+    height: 50px;
+    border-radius: 200px;
+    border:#000 2px solid;
+}
+footer h3{
+    margin-top: 10px;
+    color: #f8f5f5;
+}
+
+footer p{
+    color: #fff;
+}
+@media(max-width:900px){
+    .container {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, auto);
+        grid-template-areas: 
+        "item-1"
+        "item-2"
+        "item-4"
+        "item-3"
+        "item-5";
+    }
+main,
+nav
+{
+width: 400px;
+height: 250px;
+font-size: 15px;
+}
+header{
+    grid-area: item-1;
+
+}
+#rent .ret{
+    margin-left: -260px;
+    z-index: 0;
+}
+main{
+    grid-area: item-2;
+
+}
+
+ 
+nav{
+    grid-area: item-4;
+}
+nav p{
+    font-size: 10px;
+}
+
+
+
+ aside{
+    grid-area: item-5;
+    
+ }
+ aside h3{
+    font-size: 18px;
+
+ }
+
+aside p{
+    font-size: 13px;
+
+}
+
+ footer{
+
+    grid-area: item-3;
+;
+ }
+
+  h3{
+    font-size: 18px;
+
+ }
+ p{
+    font-size: 15px;
+
+ }
+
+ h2{
+    font-size: 18px;
+ }
+
+
+
+header,
+footer,
+aside{
+    width: 400px;
+    height: 400px;
+font-size: 10px;
+
+}
+
+}
+@media(max-width:600px){
+
+ .container {
+        display: grid;
+        padding: 20px;
+        margin: 50px 100px;
+        justify-content: center;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, auto);
+        grid-template-areas: 
+        "item-1"
+        "item-2"
+        "item-4"
+        "item-3"
+        "item-5";
+ }
+
+ header{
+    grid-area: item-1;
+ }
+header h3{
+    margin-top: 8px;
+}
+ #rent .ret img{
+    width: 60px;
+    height: 120px;
+    z-index: 0;
+
+ }
+
+ header h3{
+    margin-top: -40px;
+ }
+ h3{
+    font-size: 18px;
+
+ }
+ p{
+    font-size: 15px;
+
+ }
+
+ h2{
+    font-size: 18px;
+ }
+main{
+    grid-area: item-2;
+}
+main h3{
+    margin-top: 5px;
+}
+nav{
+    grid-area: item-4;
+}
+
+aside{
+    grid-area: item-5;
+}
+
+
+
+footer{
+    grid-area: item-3;
+}
+main,
+nav
+{
+width: 300px;
+height: 280px;
+font-size: 10px;
+
+}
+
+main .reel dl dt pre{
+        font-size: 13px;
+    font-weight: 400;
+    margin-top: -5px;
+}
+nav .reep dl dt pre{
+        font-size: 13px;
+    font-weight: 400;
+    margin-top: -5px;
+}
+dl dt pre{
+    font-size: 10px;
+    font-weight: 400;
+}
+
+header,
+footer,
+aside
+{
+    width: 300px;
+    height: 550px;
+font-size: 10px;
+
+}
+
+}
